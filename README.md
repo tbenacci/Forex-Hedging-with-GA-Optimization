@@ -1,0 +1,1 @@
+This was the industry practicum tasked to a team I was on for the completion of Purdue University's MS Business Analytics & Information Management program. We were tasked with delivering a novel solution to balance sheet hedging problem facing a company that sought a balance between risk and hedging costs.
